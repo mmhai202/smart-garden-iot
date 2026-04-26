@@ -1,0 +1,220 @@
+body {
+    /* Overall page styling */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1 {
+    /* Main heading */
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 28px;
+}
+
+#dashboard {
+    /* 2x2 dashboard layout */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Two columns */
+    gap: 10px;
+    /* Space between sections */
+    padding: 10px;
+    /* Inner spacing */
+    max-width: 1000px;
+    margin: auto;
+    /* Center the dashboard */
+}
+
+/* Align dashboard items inside the grid */
+.dashboard-item {
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-item div {
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    text-align: center;
+    margin: 5px 0;
+    /* Vertical spacing between rows */
+    font-size: 20px;
+    /* Base text size */
+}
+
+.dashboard-item h2 {
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.dashboard-item ul {
+    margin: 5px;
+    text-align: center;
+}
+
+.sensor-data {
+    display: flex;
+    justify-content: space-between;
+    /* Keep labels on the left and values on the right */
+    margin: 5px;
+    font-size: 16px;
+}
+
+.label {
+    flex: 1;
+    /* Keep labels left-aligned */
+    text-align: left;
+}
+
+.value {
+    flex: 0;
+    /* Keep numeric values right-aligned */
+    text-align: right;
+}
+
+.dashboard-item canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Watering history list */
+#watering-list {
+    padding: 0;
+    list-style: none;
+    margin-top: 10px;
+    max-height: 200px;
+    /* Maximum list height */
+    overflow-y: auto;
+    /* Enable vertical scrolling */
+    border: 1px solid #ddd;
+    /* Add a border around the list */
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+#watering-list li {
+    background: #fff;
+    margin: 10px 10px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    /* Divider between items */
+    font-size: 16px;
+}
+
+/* Control board layout */
+#control-board {
+    display: grid;
+    /* Enable grid layout */
+    grid-template-columns: 1fr 1fr;
+    /* Two equal columns */
+    gap: 20px;
+    /* Space between cells */
+    padding: 20px;
+    text-align: center;
+}
+
+/* Shared size and shape */
+#control-board button,
+#control-board .input-text {
+    width: 60%;
+    /* Fill each grid cell cleanly */
+    height: 50px;
+    font-size: 16px;
+    text-align: center;
+    border: 1px solid #ccc;
+    /* Light gray border */
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    /* Center content horizontally */
+}
+
+/* Water button */
+#waterButton {
+    background-color: #3b5bbf;
+    /* Blue */
+    color: white;
+}
+
+#waterButton:hover {
+    background-color: #2e4b9e;
+}
+
+#waterButton:active {
+    background-color: #1f3d7a;
+}
+
+/* Fan button */
+#fanButton {
+    background-color: #28a745;
+    /* Green */
+    color: white;
+}
+
+#fanButton:hover {
+    background-color: #218838;
+}
+
+#fanButton:active {
+    background-color: #1e7e34;
+}
+
+/* Set schedule button */
+#setButton {
+    background-color: #dc3545;
+    /* Red */
+    color: white;
+}
+
+#setButton:hover {
+    background-color: #c82333;
+}
+
+#setButton:active {
+    background-color: #bd2130;
+}
+
+/* Gray state when the pump is active */
+.button-disabled {
+    background-color: #6c757d !important;
+    /* Gray */
+    color: #ffffff;
+    /* White text */
+    cursor: not-allowed;
+    /* Indicate the button is unavailable */
+}
+
+.button-active,
+.button-actived {
+    background-color: #6c757d !important;
+    /* Gray */
+    color: #ffffff;
+    /* White text */
+}
+
+.wifi-setup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px auto;
+}
+
+.input-text {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
